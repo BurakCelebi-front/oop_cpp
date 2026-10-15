@@ -18,6 +18,7 @@ void saveReservationsToFile(const vector<Reservation>& reservations) {
     if (!file.is_open()) {
         throw HotelException("Could not open file for writing!");
     }
+    // range-based for: cleaner than index-based loop
     for (const auto& r : reservations) {
         file << "ID:"     << r.getReservationId() << ","
              << "Guest:"  << r.getGuestName()     << ","
@@ -44,7 +45,7 @@ void loadReservationsFromFile() {
 
 int main() {
 
-    // 1) OBJECTS
+    // 1) CREATE OBJECTS
     Guest g1("Alice Johnson", "G001", 30, "101", 0.0);
     Guest g2("Bob Smith",     "G002", 45, "102", 0.0);
     Guest g3("Carol White",   "G003", 28, "201", 0.0);
@@ -52,13 +53,15 @@ int main() {
     Receptionist r1("David Brown", "E001", 32, 2000.0, "Morning", 5);
     Housekeeper  h1("Eva Green",   "E002", 40, 1800.0, 12, "2nd Floor");
 
-    //  use of RoomType enum 
+    // RoomType enum: type-safe, no raw strings like "Single"
     Room room101("101", RoomType::Single, 100.0);
     Room room102("102", RoomType::Double, 150.0);
     Room room201("201", RoomType::Suite,  300.0);
 
 
-    // 2) POLYMORPHISM — range-based for ile
+    // 2) POLYMORPHISM
+    // Person* pointer allows calling the correct getInfo()
+    // on each object at runtime — this is dynamic dispatch
     cout << "\n===== ALL PERSONS =====" << endl;
     vector<Person*> persons = {&g1, &g2, &g3, &r1, &h1};
 
@@ -81,26 +84,27 @@ int main() {
     }
 
 
-    // 4) EXCEPTION — custom exception classes
+    // 4) EXCEPTIONS
+    // Each catch handles a specific exception type
     cout << "\n===== EXCEPTION TEST =====" << endl;
     try {
         room101.book();
         cout << "Room 101 booked." << endl;
-        room101.book();   // RoomNotAvailableException
+        room101.book();  // throws RoomNotAvailableException
     }
     catch (const RoomNotAvailableException& e) {
         cout << e.what() << endl;
     }
 
     try {
-        Reservation bad("R999", g1, room102, -3);   // InvalidReservationException
+        Reservation bad("R999", g1, room102, -3);  // throws InvalidReservationException
     }
     catch (const InvalidReservationException& e) {
         cout << e.what() << endl;
     }
 
 
-    // 5) RESERVATIONS
+    // 5) RESERVATIONS VECTOR
     room102.book();
     room201.book();
 
@@ -111,10 +115,10 @@ int main() {
     };
 
 
-    // 6) ALGORITHMS
+    // 6) STL ALGORITHMS
     cout << "\n===== ALGORITHMS =====" << endl;
 
-    // sort
+    // sort: uses operator< defined in Reservation
     sort(reservations.begin(), reservations.end());
     cout << "Sorted by cost:" << endl;
     for (const auto& r : reservations) {
@@ -122,7 +126,8 @@ int main() {
              << " -> $" << r.getTotalCost() << endl;
     }
 
-    // find_if — lambda
+    // find_if: returns iterator to first match
+    // lambda defines the search condition inline
     auto found = find_if(reservations.begin(), reservations.end(),
         [](const Reservation& r) { return r.getTotalCost() > 500.0; });
 
@@ -131,19 +136,20 @@ int main() {
              << " ($" << found->getTotalCost() << ")" << endl;
     }
 
-    // count_if — lambda
+    // count_if: counts elements matching the condition
     int longStays = count_if(reservations.begin(), reservations.end(),
         [](const Reservation& r) { return r.getNights() > 3; });
     cout << "Stays longer than 3 nights: " << longStays << endl;
 
 
-    // 7) FILE
+    // 7) FILE READ / WRITE
     cout << "\n===== FILE OPERATIONS =====" << endl;
     try {
         saveReservationsToFile(reservations);
         loadReservationsFromFile();
     }
     catch (const HotelException& e) {
+        // catches any hotel-related file error
         cout << e.what() << endl;
     }
 

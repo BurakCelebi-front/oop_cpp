@@ -1,4 +1,5 @@
-#pragma once
+#ifndef EMPLOYEE_H
+#define EMPLOYEE_H
 
 #include "Person.h"
 
@@ -21,8 +22,13 @@ public:
         cout << "Salary     : $" << salary << endl;
     }
 
-    [[nodiscard]] virtual double calculatePay() const { return salary; }
+    // Virtual so Receptionist and Housekeeper can override with their own bonus logic.
+    virtual double calculatePay() const {
+        return salary;
+    }
 
-    [[nodiscard]] string getDepartment() const { return department; }
-    [[nodiscard]] double getSalary()     const { return salary; }
+    string getDepartment() const { return department; }
+    double getSalary()     const { return salary; }
 };
+
+#endif

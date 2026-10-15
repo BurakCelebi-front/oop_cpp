@@ -23,6 +23,8 @@ public:
         cout << "Total Pay     : $" << calculatePay() << endl;
     }
 
+    // Overrides Employee's calculatePay()
+    // Adds $5 bonus per room cleaned on top of base salary
     [[nodiscard]] double calculatePay() const override {
         return salary + (roomsCleaned * 5.0);
     }

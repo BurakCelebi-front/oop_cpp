@@ -34,6 +34,7 @@ public:
         cout << "Total Cost : $" << totalCost << endl;
     }
 
+    // Required by sort() — compares by total cost
     bool operator<(const Reservation& other) const {
         return totalCost < other.totalCost;
     }

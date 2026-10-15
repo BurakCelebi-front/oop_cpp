@@ -23,10 +23,12 @@ public:
         cout << "Total Pay : $" << calculatePay() << endl;
     }
 
+    // Overrides Employee's calculatePay()
+    // Adds $10 bonus per check-in on top of base salary
     [[nodiscard]] double calculatePay() const override {
         return salary + (checkInsToday * 10.0);
     }
 
-    [[nodiscard]] string getShift()        const { return shift; }
+    [[nodiscard]] string getShift()         const { return shift; }
     [[nodiscard]] int    getCheckInsToday() const { return checkInsToday; }
 };

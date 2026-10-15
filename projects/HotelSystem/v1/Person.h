@@ -6,6 +6,7 @@
 using namespace std;
 
 // Abstract base class — cannot create objects directly
+// Every subclass must implement getInfo().
 class Person {
 protected:
     string name;

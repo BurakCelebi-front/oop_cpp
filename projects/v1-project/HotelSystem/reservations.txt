@@ -1,3 +1,0 @@
-ID:R001,Guest:Alice Johnson,Room:101,Nights:3,Cost:$300
-ID:R003,Guest:Carol White,Room:201,Nights:2,Cost:$600
-ID:R002,Guest:Bob Smith,Room:102,Nights:5,Cost:$750

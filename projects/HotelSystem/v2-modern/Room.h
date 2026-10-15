@@ -5,14 +5,15 @@
 #include "HotelException.h"
 using namespace std;
 
-// Type-safe enum — "Single" string 
+// enum class: type-safe, avoids naming conflicts
+// e.g. RoomType::Single instead of raw string "Single"
 enum class RoomType {
     Single,
     Double,
     Suite
 };
 
-// Turn enum to string (getInfo method will use this)
+// Helper: converts enum value to printable string
 inline string roomTypeToString(RoomType type) {
     switch (type) {
         case RoomType::Single: return "Single";
@@ -44,6 +45,7 @@ public:
         cout << "Status : " << (isAvailable ? "Available" : "Occupied") << endl;
     }
 
+    // Operator overloads: enable sort() and direct comparison
     bool operator<(const Room& other)  const { return pricePerNight < other.pricePerNight; }
     bool operator==(const Room& other) const { return roomNumber == other.roomNumber; }
 
@@ -54,6 +56,7 @@ public:
 
     void book() {
         if (!isAvailable) {
+            // throws custom exception instead of generic runtime_error
             throw RoomNotAvailableException(roomNumber);
         }
         isAvailable = false;
