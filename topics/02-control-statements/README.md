@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="../../README.md">🏠 Home</a> ·
-  <a href="#concept">Concept</a> ·
-  <a href="#modern">Modern C++</a> ·
-  <a href="#pitfalls">Pitfalls</a> ·
-  <a href="#run">Run</a>
+  <a href="../../README.md"><img src="../../assets/nav/home.svg" alt="Home"></a>
+  <a href="#concept"><img src="../../assets/nav/concept.svg" alt="Concept"></a>
+  <a href="#modern"><img src="../../assets/nav/modern.svg" alt="Modern C++"></a>
+  <a href="#pitfalls"><img src="../../assets/nav/pitfalls.svg" alt="Pitfalls"></a>
+  <a href="#run"><img src="../../assets/nav/run.svg" alt="Run"></a>
 </p>
 
 # 🔀 02 — Control Statements
@@ -53,8 +53,8 @@ g++ -std=c++20 -Wall -Wextra main.cpp -o control && ./control
 
 ---
 
-<table width="100%"><tr>
-<td align="left" width="33%">[← 01 Data Types](../01-data-types)</td>
-<td align="center" width="34%"><a href="../../README.md#topics">All topics</a></td>
-<td align="right" width="33%">[03 Iteration →](../03-iteration)</td>
-</tr></table>
+<p align="center">
+  <a href="../01-data-types"><img src="../../assets/nav/prev-01.svg" alt="Previous: 01 Data Types"></a>
+  <a href="../../README.md#topics"><img src="../../assets/nav/all-topics-tile.svg" alt="All topics"></a>
+  <a href="../03-iteration"><img src="../../assets/nav/next-03.svg" alt="Next: 03 Iteration"></a>
+</p>
