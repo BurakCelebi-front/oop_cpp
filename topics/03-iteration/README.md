@@ -1,51 +1,52 @@
 <p align="center">
-  <img src="../../assets/topic-02.svg" width="100%" alt="Topic 02 — Control Statements">
+  <img src="../../assets/topic-03.svg" width="100%" alt="Topic 03 — Iteration">
 </p>
 
 <p align="center">
-  <a href="../../README.md">🏠 Home</a> ·
-  <a href="#concept">Concept</a> ·
-  <a href="#modern">Modern C++</a> ·
-  <a href="#pitfalls">Pitfalls</a> ·
-  <a href="#run">Run</a>
+  <a href="../../README.md"><img src="../../assets/nav/home.svg" alt="Home"></a>
+  <a href="#concept"><img src="../../assets/nav/concept.svg" alt="Concept"></a>
+  <a href="#modern"><img src="../../assets/nav/modern.svg" alt="Modern C++"></a>
+  <a href="#pitfalls"><img src="../../assets/nav/pitfalls.svg" alt="Pitfalls"></a>
+  <a href="#run"><img src="../../assets/nav/run.svg" alt="Run"></a>
 </p>
 
-# 🔀 02 — Control Statements
+# 🔁 03 — Iteration
 
 <a id="concept"></a>
 ## 💡 Concept
 
-Control statements decide which code runs. `if / else` chooses a path based on
-a condition, and `switch` picks one case out of many fixed values. The ternary
-operator `?:` is a short `if / else` that produces a value. Logical operators
-`&&`, `||` and `!` combine conditions, and they stop evaluating as soon as the
-result is known (short-circuit).
+Loops repeat a block of code. `for` is best when I know how many times to
+repeat, `while` when I repeat until a condition changes, and `do-while` when
+the body must run at least once. The range-based `for` walks through every
+element of a container. `break` leaves the loop, `continue` jumps to the next
+iteration.
 
 <a id="modern"></a>
 ## ✨ Modern C++ way
 
 | Old style | Modern style | Why |
 |---|---|---|
-| Variable declared before `if` | `if (auto x = f(); x > 0)` (C++17) | Variable stays inside the `if`, scope is smaller |
-| `switch` on plain `int` codes | `switch` on `enum class` | Named cases, compiler warns about missing ones |
-| Silent fall-through | `[[fallthrough]];` | Shows the fall-through is intentional |
-| Nested `if` returning a value | Ternary `a ? b : c` | One line, can initialize a `const` |
+| `for (int i = 0; i < v.size(); i++)` | `for (const auto& x : v)` | No index, no off-by-one, no signed/unsigned warning |
+| `for (auto x : v)` on big objects | `for (const auto& x : v)` | Reference avoids a copy |
+| Separate counter before the loop | `for (int i{1}; const auto& x : v)` (C++20) | Counter lives only inside the loop |
+| `for (int i = 1; i < 8; i++)` | `for (int i : std::views::iota(1, 8))` (C++20) | Reads as "numbers from 1 to 7" |
+| `i++` | `++i` | Never makes a temporary copy (matters for iterators) |
 
 <a id="pitfalls"></a>
 ## ⚠️ Common pitfalls
 
 > [!WARNING]
-> - **`=` instead of `==`:** `if (x = 5)` assigns and is always true. Compile with `-Wall`.
-> - **Forgetting `break`:** the next case also runs. Add `break` or mark it with `[[fallthrough]]`.
-> - **Dangling `else`:** without braces, `else` belongs to the nearest `if`. Always use `{ }`.
-> - **Side effects in conditions:** in `a && f()`, `f()` never runs when `a` is false.
-> - **Comparing doubles with `==`:** floating-point values are rarely exactly equal.
+> - **Off-by-one:** `<=` vs `<` decides whether the last element is included.
+> - **Infinite loop:** the `while` condition never becomes false because the variable is not updated.
+> - **Copying in range-for:** `for (auto x : v)` changes the copy, not the element. Use `auto&`.
+> - **Changing a vector while looping over it:** `push_back` / `erase` inside a range-for invalidates iterators.
+> - **`break` in nested loops:** it only leaves the innermost loop.
 
 <a id="run"></a>
 ## ▶️ Build & run
 
 ```bash
-g++ -std=c++20 -Wall -Wextra main.cpp -o control && ./control
+g++ -std=c++20 -Wall -Wextra main.cpp -o iteration && ./iteration
 ```
 
 > [!TIP]
@@ -53,8 +54,8 @@ g++ -std=c++20 -Wall -Wextra main.cpp -o control && ./control
 
 ---
 
-<table width="100%"><tr>
-<td align="left" width="33%">[← 01 Data Types](../01-data-types)</td>
-<td align="center" width="34%"><a href="../../README.md#topics">All topics</a></td>
-<td align="right" width="33%">[03 Iteration →](../03-iteration)</td>
-</tr></table>
+<p align="center">
+  <a href="../02-control-statements"><img src="../../assets/nav/prev-02.svg" alt="Previous: 02 Control Statements"></a>
+  <a href="../../README.md#topics"><img src="../../assets/nav/all-topics-tile.svg" alt="All topics"></a>
+  <a href="../04-basic-data-structures"><img src="../../assets/nav/next-04.svg" alt="Next: 04 Basic Data Structures"></a>
+</p>
