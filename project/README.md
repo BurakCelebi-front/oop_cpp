@@ -1,36 +1,75 @@
-# Hotel Management System — C++ OOP
+<p align="center">
+  <img src="../assets/project-banner.svg" width="100%" alt="Hotel Management System — C++ OOP final project">
+</p>
 
-A console-based hotel management application built in C++ as part of a university Object-Oriented Programming course. The project covers core OOP principles and standard library usage, and was later refactored to apply modern C++ practices.
+<p align="center">
+  <a href="../README.md">🏠 Home</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#design">Design</a> ·
+  <a href="#versions">v1 vs v2</a> ·
+  <a href="#run">Run</a>
+</p>
 
----
+A console-based hotel management application built in C++ for a university
+**Object-Oriented Programming** course. It covers the core OOP principles and
+standard library usage, and was later refactored to apply modern C++ practices.
 
-## What It Does
+<a id="features"></a>
+## ✨ What it does
 
-Manages hotel operations through an object-oriented model:
+| | |
+|:-:|---|
+| 👥 | Tracks **guests**, **employees** (receptionists and housekeepers) and **rooms** |
+| 🧾 | Handles **reservations** with automatic cost calculation |
+| 💾 | **Reads and writes** reservation data to a file |
+| 🎭 | Demonstrates **runtime polymorphism** through a shared `Person*` interface |
 
-- Tracks guests, employees (receptionists and housekeepers), and rooms
-- Handles reservations with automatic cost calculation
-- Reads and writes reservation data to a file
-- Demonstrates runtime polymorphism through a shared `Person*` interface
+<a id="design"></a>
+## 🧬 Class hierarchy
 
----
-
-## Class Hierarchy
-
+```mermaid
+classDiagram
+    direction TB
+    class Person {
+        <<abstract>>
+        +getInfo()* void
+        +getName() string
+        +getId() string
+        +getAge() int
+    }
+    class Guest {
+        +getRoomNumber() string
+        +getBalance() double
+    }
+    class Employee {
+        +calculatePay() double
+        +getDepartment() string
+    }
+    class Receptionist {
+        +calculatePay() double
+        +getShift() string
+    }
+    class Housekeeper {
+        +calculatePay() double
+        +getAssignedFloor() string
+    }
+    class Room {
+        +operator<() bool
+        +operator==() bool
+    }
+    class Reservation {
+        +getTotalCost() double
+        +operator<() bool
+    }
+    Person <|-- Guest
+    Person <|-- Employee
+    Employee <|-- Receptionist
+    Employee <|-- Housekeeper
+    Reservation --> Guest
+    Reservation --> Room
 ```
-Person  (abstract)
-├── Guest
-└── Employee
-    ├── Receptionist
-    └── Housekeeper
 
-Room         (independent)
-Reservation  (independent)
-```
-
----
-
-## Key Concepts Implemented
+## 🧩 Key concepts implemented
 
 | Concept | Where |
 |---|---|
@@ -42,15 +81,18 @@ Reservation  (independent)
 | STL algorithms | `sort()`, `find_if()`, `count_if()` |
 | File I/O | `ofstream` / `ifstream` |
 
----
+<a id="versions"></a>
+## 🔄 Two versions
 
-## Two Versions
+The repository contains two versions of the same project:
 
-This repository contains two versions of the same project.
+> [!NOTE]
+> **`v1/`** — the original version written during the course. It focuses on
+> meeting the requirements clearly and keeping the code readable for a beginner.
 
-**`v1/`** — Original version written during the course. Focuses on meeting requirements clearly and keeping the code readable for a beginner.
-
-**`v2-modern/`** — Refactored after the course ended. Same logic, updated to C++17 conventions.
+> [!TIP]
+> **`v2-modern/`** — refactored after the course ended. Same logic, updated to
+> C++17 conventions.
 
 | | v1 | v2-modern |
 |---|---|---|
@@ -61,22 +103,31 @@ This repository contains two versions of the same project.
 | Getters | Standard | `[[nodiscard]]` attribute |
 | Algorithms | Manual `for` + `if` | `find_if`, `count_if` with lambdas |
 
----
+<a id="run"></a>
+## ▶️ How to run
 
-## How to Run
-
-Requires a C++17 compatible compiler (g++ or clang++).
+> [!IMPORTANT]
+> Requires a C++17-compatible compiler (`g++` or `clang++`).
 
 ```bash
+cd project/HotelSystem/v2-modern   # or v1
+
 # compile
-g++ -std=c++17 main.cpp -o hotel
+g++ -std=c++17 -Wall -Wextra main.cpp -o hotel
 
 # run
 ./hotel
 ```
 
+## 📝 Notes
+
+This was submitted as a study project. GitHub was not part of the workflow at
+the time, so it was uploaded after the course ended. The refactored version
+(`v2-modern`) was written separately to consolidate what was learned.
+
 ---
 
-## Notes
-
-This was submitted as a study project. GitHub was not part of the workflow at the time, so it was uploaded after the course ended. The refactored version (`v2-modern`) was written separately to consolidate what was learned.
+<p align="center">
+  <a href="../topics/12-file-io">← 12 File I/O</a> ·
+  <a href="../README.md#topics">All topics</a>
+</p>
