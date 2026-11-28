@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="../../README.md">🏠 Home</a> ·
-  <a href="#concept">Concept</a> ·
-  <a href="#modern">Modern C++</a> ·
-  <a href="#pitfalls">Pitfalls</a> ·
-  <a href="#run">Run</a>
+  <a href="../../README.md"><img src="../../assets/nav/home.svg" alt="Home"></a>
+  <a href="#concept"><img src="../../assets/nav/concept.svg" alt="Concept"></a>
+  <a href="#modern"><img src="../../assets/nav/modern.svg" alt="Modern C++"></a>
+  <a href="#pitfalls"><img src="../../assets/nav/pitfalls.svg" alt="Pitfalls"></a>
+  <a href="#run"><img src="../../assets/nav/run.svg" alt="Run"></a>
 </p>
 
 # ➕ 08 — Operator Overloading
@@ -53,8 +53,8 @@ g++ -std=c++20 -Wall -Wextra main.cpp -o operators && ./operators
 
 ---
 
-<table width="100%"><tr>
-<td align="left" width="33%">[← 07 Inheritance](../07-inheritance)</td>
-<td align="center" width="34%"><a href="../../README.md#topics">All topics</a></td>
-<td align="right" width="33%">[09 Polymorphism & Friendship →](../09-polymorphism-friendship)</td>
-</tr></table>
+<p align="center">
+  <a href="../07-inheritance"><img src="../../assets/nav/prev-07.svg" alt="Previous: 07 Inheritance"></a>
+  <a href="../../README.md#topics"><img src="../../assets/nav/all-topics-tile.svg" alt="All topics"></a>
+  <a href="../09-polymorphism-friendship"><img src="../../assets/nav/next-09.svg" alt="Next: 09 Polymorphism & Friendship"></a>
+</p>
