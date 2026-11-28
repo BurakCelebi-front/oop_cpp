@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="#why">Why</a> ·
-  <a href="#topics">Topics</a> ·
-  <a href="#project">Project</a> ·
-  <a href="#learned">What I learned</a> ·
-  <a href="#build">Build &amp; run</a>
+  <a href="#why"><img src="assets/nav/why.svg" alt="Why"></a>
+  <a href="#topics"><img src="assets/nav/topics.svg" alt="Topics"></a>
+  <a href="#project"><img src="assets/nav/project.svg" alt="Project"></a>
+  <a href="#learned"><img src="assets/nav/learned.svg" alt="What I learned"></a>
+  <a href="#build"><img src="assets/nav/build.svg" alt="Build &amp; run"></a>
 </p>
 
 My university **Object-Oriented Programming** course, revisited with modern C++.
@@ -111,9 +111,10 @@ The project exists in **two versions**, so the difference is easy to see:
 | Algorithms | Manual `for` + `if` | `find_if`, `count_if` with lambdas |
 | Standard | Older C++ | C++17 |
 
-> [!NOTE]
-> Full details, design decisions and the class diagram are in
-> **[project/README.md](project/README.md)**.
+<p align="center">
+  <a href="topics/01-data-types"><img src="assets/nav/next-01.svg" alt="Start with topic 01 — Data Types"></a>
+  <a href="project"><img src="assets/nav/next-project.svg" alt="Open the Hotel System project"></a>
+</p>
 
 <a id="learned"></a>
 ## 🧠 What I learned
