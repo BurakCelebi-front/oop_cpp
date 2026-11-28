@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="69" height="36" viewBox="0 0 69 36" role="img" aria-label="Run">
+<title>Run</title>
+<style>.d{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="68" height="35" rx="17.5" fill="#0f1c2a" stroke="#28c840" stroke-opacity=".55"/>
+<circle class="d" cx="18" cy="18" r="4" fill="#28c840"/>
+<text x="41.5" y="22.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">Run</text>
+</svg>

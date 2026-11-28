@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="36" viewBox="0 0 130 36" role="img" aria-label="Modern C++">
+<title>Modern C++</title>
+<style>.d{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="129" height="35" rx="17.5" fill="#0f1c2a" stroke="#00a2ff" stroke-opacity=".55"/>
+<circle class="d" cx="18" cy="18" r="4" fill="#00a2ff"/>
+<text x="72.0" y="22.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">Modern C++</text>
+</svg>
