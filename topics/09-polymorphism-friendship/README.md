@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="../../README.md">🏠 Home</a> ·
-  <a href="#concept">Concept</a> ·
-  <a href="#modern">Modern C++</a> ·
-  <a href="#pitfalls">Pitfalls</a> ·
-  <a href="#run">Run</a>
+  <a href="../../README.md"><img src="../../assets/nav/home.svg" alt="Home"></a>
+  <a href="#concept"><img src="../../assets/nav/concept.svg" alt="Concept"></a>
+  <a href="#modern"><img src="../../assets/nav/modern.svg" alt="Modern C++"></a>
+  <a href="#pitfalls"><img src="../../assets/nav/pitfalls.svg" alt="Pitfalls"></a>
+  <a href="#run"><img src="../../assets/nav/run.svg" alt="Run"></a>
 </p>
 
 # 🎭 09 — Polymorphism and Friendship
@@ -58,8 +58,8 @@ g++ -std=c++20 -Wall -Wextra main.cpp -o polymorphism && ./polymorphism
 
 ---
 
-<table width="100%"><tr>
-<td align="left" width="33%">[← 08 Operator Overloading](../08-operator-overloading)</td>
-<td align="center" width="34%"><a href="../../README.md#topics">All topics</a></td>
-<td align="right" width="33%">[10 Exceptions →](../10-exceptions)</td>
-</tr></table>
+<p align="center">
+  <a href="../08-operator-overloading"><img src="../../assets/nav/prev-08.svg" alt="Previous: 08 Operator Overloading"></a>
+  <a href="../../README.md#topics"><img src="../../assets/nav/all-topics-tile.svg" alt="All topics"></a>
+  <a href="../10-exceptions"><img src="../../assets/nav/next-10.svg" alt="Next: 10 Exceptions"></a>
+</p>
