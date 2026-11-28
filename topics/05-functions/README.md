@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="../../README.md">🏠 Home</a> ·
-  <a href="#concept">Concept</a> ·
-  <a href="#modern">Modern C++</a> ·
-  <a href="#pitfalls">Pitfalls</a> ·
-  <a href="#run">Run</a>
+  <a href="../../README.md"><img src="../../assets/nav/home.svg" alt="Home"></a>
+  <a href="#concept"><img src="../../assets/nav/concept.svg" alt="Concept"></a>
+  <a href="#modern"><img src="../../assets/nav/modern.svg" alt="Modern C++"></a>
+  <a href="#pitfalls"><img src="../../assets/nav/pitfalls.svg" alt="Pitfalls"></a>
+  <a href="#run"><img src="../../assets/nav/run.svg" alt="Run"></a>
 </p>
 
 # 🧩 05 — Functions
@@ -53,8 +53,8 @@ g++ -std=c++20 -Wall -Wextra main.cpp -o functions && ./functions
 
 ---
 
-<table width="100%"><tr>
-<td align="left" width="33%">[← 04 Basic Data Structures](../04-basic-data-structures)</td>
-<td align="center" width="34%"><a href="../../README.md#topics">All topics</a></td>
-<td align="right" width="33%">[06 Classes →](../06-classes)</td>
-</tr></table>
+<p align="center">
+  <a href="../04-basic-data-structures"><img src="../../assets/nav/prev-04.svg" alt="Previous: 04 Basic Data Structures"></a>
+  <a href="../../README.md#topics"><img src="../../assets/nav/all-topics-tile.svg" alt="All topics"></a>
+  <a href="../06-classes"><img src="../../assets/nav/next-06.svg" alt="Next: 06 Classes"></a>
+</p>
