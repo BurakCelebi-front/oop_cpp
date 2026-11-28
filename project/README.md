@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="../README.md">🏠 Home</a> ·
-  <a href="#features">Features</a> ·
-  <a href="#design">Design</a> ·
-  <a href="#versions">v1 vs v2</a> ·
-  <a href="#run">Run</a>
+  <a href="../README.md"><img src="../assets/nav/home.svg" alt="Home"></a>
+  <a href="#features"><img src="../assets/nav/features.svg" alt="Features"></a>
+  <a href="#design"><img src="../assets/nav/design.svg" alt="Design"></a>
+  <a href="#versions"><img src="../assets/nav/versions.svg" alt="v1 vs v2"></a>
+  <a href="#run"><img src="../assets/nav/run.svg" alt="Run"></a>
 </p>
 
 A console-based hotel management application built in C++ for a university
@@ -128,6 +128,6 @@ the time, so it was uploaded after the course ended. The refactored version
 ---
 
 <p align="center">
-  <a href="../topics/12-file-io">← 12 File I/O</a> ·
-  <a href="../README.md#topics">All topics</a>
+  <a href="../topics/12-file-io"><img src="../assets/nav/prev-12.svg" alt="Previous: 12 File I/O"></a>
+  <a href="../README.md#topics"><img src="../assets/nav/all-topics-tile.svg" alt="All topics"></a>
 </p>
