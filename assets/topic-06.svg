@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Topic 06: Classes">
+<title>Topic 06: Classes</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1622"/><stop offset="1" stop-color="#12263a"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00599C"/><stop offset=".5" stop-color="#5BC0EB"/><stop offset="1" stop-color="#9B8CFF"/></linearGradient>
+</defs>
+<style>
+.n{font:800 92px ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:url(#ac);opacity:0;animation:in .8s ease-out .1s forwards}
+.t{font:700 44px ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3;opacity:0;animation:in .8s ease-out .35s forwards}
+.s{font:400 21px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;fill:#8fb3cc;opacity:0;animation:in .8s ease-out .6s forwards}
+.u{transform-origin:240px 0;transform:scaleX(0);animation:grow 1.1s cubic-bezier(.2,.8,.2,1) .5s forwards}
+.d{fill:#5BC0EB;animation:pulse 3s ease-in-out infinite}
+.d2{animation-delay:1s}.d3{animation-delay:2s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes grow{to{transform:scaleX(1)}}
+@keyframes pulse{0%,100%{opacity:.15}50%{opacity:.9}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="180" rx="16" fill="url(#bg)"/>
+<text class="n" x="48" y="122">06</text>
+<text class="t" x="240" y="86">Classes</text>
+<rect class="u" x="240" y="104" width="560" height="4" rx="2" fill="url(#ac)"/>
+<text class="s" x="240" y="146">encapsulation · initializer lists · const methods · RAII</text>
+<circle class="d" cx="1100" cy="90" r="7"/><circle class="d d2" cx="1124" cy="90" r="7"/><circle class="d d3" cx="1148" cy="90" r="7"/>
+</svg>
